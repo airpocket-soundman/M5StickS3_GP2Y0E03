@@ -1,0 +1,2 @@
+# M5StickS3_GP2Y0E03
+GP2Y0E03の動作テスト用
